@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Results directory (not included in repository - created by config.py)
+results/
+
+# GCAM outputs (large text files)
+*.txt
+!requirements.txt
+!LICENSE.txt
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Large data files - keep these essential files
+!data/NREL_ATB_GCAM_Techs_Params.xlsx
+!data/NREL_ATB_GCAM_Techs_Raw.xlsx
+!data/NREL_ATB_GCAM_Techs_Raw2.xlsx
+!data/2023-ATB-Data_Master_v9.0.xlsx
+!data/desal_states.csv
+
+# GCAM installation - tracked with Git LFS (see .gitattributes)
+!GCAM.zip
+
+# Monte Carlo intermediate files
+MC_Results*/
+*_worker_*.txt

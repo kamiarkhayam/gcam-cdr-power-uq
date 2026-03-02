@@ -1,0 +1,51 @@
+﻿State,Share weights,ISO
+Alaska,1,AK
+Alabama,1,AL
+Arkansas,0,AR
+Arizona,0,AZ
+California,1,CA
+Colorado,0,CO
+Connecticut,1,CT
+Delaware,1,DE
+Florida,1,FL
+Georgia,1,GA
+Hawaii,1,HI
+Iowa,0,IA
+Idaho,0,ID
+Illinois,0,IL
+Indiana,0,IN
+Kansas,0,KS
+Kentucky,0,KY
+Louisiana,1,LA
+Massachusetts,1,MA
+Maryland,1,MD
+Maine,1,ME
+Michigan,0,MI
+Minnesota,0,MN
+Missouri,0,MO
+Mississippi,1,MS
+Montana,0,MT
+North Carolina,1,NC
+North Dakota,0,ND
+Nebraska,0,NE
+New Hampshire,1,NH
+New Jersey,1,NJ
+New Mexico,0,NM
+Nevada,0,NV
+New York,1,NY
+Ohio,0,OH
+Oklahoma,0,OK
+Oregon,1,OR
+Pennsylvania,0,PA
+Rhode Island,1,RI
+South Carolina,1,SC
+South Dakota,0,SD
+Tennessee,0,TN
+Texas,1,TX
+Utah,0,UT
+Virginia,1,VA
+Vermont,0,VT
+Washington,1,WA
+Wisconsin,0,WI
+West Virginia,0,WV
+Wyoming,0,WY

@@ -1,0 +1,9 @@
+# Git Large File Storage (LFS) Configuration
+# Track files larger than GitHub's 100 MB limit
+# GCAM installation (670 MB)
+GCAM.zip filter=lfs diff=lfs merge=lfs -text
+# Large NREL ATB master file (4.8 MB - optional but good practice)
+data/2023-ATB-Data_Master_v9.0.xlsx filter=lfs diff=lfs merge=lfs -text
+# Future large files (uncomment if needed)
+# results/models/*.pth filter=lfs diff=lfs merge=lfs -text
+# results/models/*.onnx filter=lfs diff=lfs merge=lfs -text
